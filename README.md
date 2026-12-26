@@ -369,6 +369,8 @@ Google's Project Zero series of articles that detail vulnerabilities in the wire
 * macOS menu bar screen guard that locks and unlocks your display with a hotkey. Open source, no telemetry.
 ### [Wardlume](https://wardlume.github.io)
 * Locks a Mac's keyboard, mouse, and trackpad at the event-tap level while the screen stays visible. Sandboxed with no network entitlement; unlocks with Touch ID or Apple Watch.
+### [Kage](https://gitlab.com/YKupriyanov/Kage)
+* Menu bar app that blocks telemetry, phishing and malware domains for every app on the Mac, encrypts DNS, alerts on Wi-Fi gateway and ARP hijacking, and watches LaunchAgents and LaunchDaemons for 20+ known macOS stealers. Free, GPLv3, notarized.
 
 ## Remote Access Toolkits
 ### [Empyre](https://github.com/EmpireProject/EmPyre)

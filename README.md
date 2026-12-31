@@ -365,6 +365,9 @@ Google's Project Zero series of articles that detail vulnerabilities in the wire
 ### [Wardlume](https://wardlume.shipronin.com/)
 * Locks a Mac's keyboard, mouse, and trackpad at the event-tap level while the screen stays visible. Sandboxed with no network entitlement; unlocks with Touch ID or Apple Watch.
 
+### [Ward](https://github.com/whereisdw/ward)
+* Read-only local CLI for auditing macOS AI coding agent sessions (Claude Code, Codex) for leaked credentials, destructive shell commands, and unexpected network calls. Zero network access, no telemetry.
+
 ## Remote Access Toolkits
 ### [Empyre](https://github.com/EmpireProject/EmPyre)
 ### [Bella](https://github.com/kai5263499/Bella)
